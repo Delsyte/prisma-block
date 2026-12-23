@@ -1,0 +1,10 @@
+{
+  "name": "Prisma Slide",
+  "short_name": "Prisma Slide",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a1440",
+  "theme_color": "#1a1440",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
