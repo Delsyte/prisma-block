@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.prismaslide",
+  "appName": "Prisma Slide",
+  "webDir": "dist",
+  "backgroundColor": "#1a1440"
+}
