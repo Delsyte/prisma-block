@@ -1,0 +1,22 @@
+{
+  "name": "prisma-slide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "start": "npm run build && node tools/serve.mjs",
+    "test": "npm run build && node tools/test.mjs",
+    "levels": "npm run build && node tools/make-levels.mjs && npm run build"
+  },
+  "dependencies": {
+    "@capacitor-community/admob": "^8.2.1",
+    "@capacitor/android": "^8.5.0",
+    "@capacitor/app": "^8.0.0",
+    "@capacitor/core": "^8.5.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.5.0",
+    "typescript": "^6.0.3"
+  }
+}
